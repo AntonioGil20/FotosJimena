@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Fotografía</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Lente & Luz</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Capturando momentos inolvidables</h1>
+            <p>Fotografía profesional para bodas, retratos y eventos.</p>
+            <a href="#contacto" class="btn">Reserva una sesión</a>
+        </div>
+    </header>
+
+    <section id="galeria" class="gallery-section">
+        <h2>Mi Trabajo</h2>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=800&auto=format&fit=crop" alt="Fotografía 1" class="gallery-img">
+            <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=800&auto=format&fit=crop" alt="Fotografía 2" class="gallery-img">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800&auto=format&fit=crop" alt="Fotografía 3" class="gallery-img">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=800&auto=format&fit=crop" alt="Fotografía 4" class="gallery-img">
+            <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=800&auto=format&fit=crop" alt="Fotografía 5" class="gallery-img">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=800&auto=format&fit=crop" alt="Fotografía 6" class="gallery-img">
+        </div>
+    </section>
+
+    <section id="servicios" class="services-section">
+        <h2>Servicios</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <h3>Bodas</h3>
+                <p>Cobertura completa de tu día especial con un estilo documental y emotivo.</p>
+            </div>
+            <div class="service-card">
+                <h3>Retratos</h3>
+                <p>Sesiones individuales o en pareja, en estudio o locaciones exteriores.</p>
+            </div>
+            <div class="service-card">
+                <h3>Eventos</h3>
+                <p>Captura de la esencia y los detalles de tus reuniones y celebraciones.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <h2>Trabajemos juntos</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Tu Nombre" required>
+            <input type="email" placeholder="Tu Correo" required>
+            <textarea rows="5" placeholder="Cuéntame sobre tu idea o evento..." required></textarea>
+            <button type="submit" class="btn">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
